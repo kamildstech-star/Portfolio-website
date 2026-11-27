@@ -1,31 +1,37 @@
-# Kamil. / Portfolio
-A dark bento portfolio for a full stack developer. Next.js App Router, TypeScript, Tailwind CSS, Motion for React, a local shadcn-style/Radix button, Lucide React, MDX, Zod, and Resend. The three concept studies are explicitly illustrative and do not represent shipped work.
+# Kamil Shehzad | Portfolio
+
+A Nova Astro-inspired portfolio for a full-stack developer. Built with Next.js App Router, TypeScript, Tailwind CSS, Motion for React and MDX. Includes work history, a downloadable résumé, and three case studies with original illustrations rather than client screenshots.
 
 ## Run locally
-Use Node 22 or newer and npm. Unzip the source, then run:
+
+Use Node.js 22 or newer and npm.
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. No credentials are required to run or build. Use `npm run test`, `npm run lint`, `npm run typecheck`, and `npm run build`. Use `npm start` after building to run the production output locally.
+Open http://localhost:3000. No credentials are needed for the portfolio, résumé, Gmail link, copy-email button, or click-to-call link.
 
-## Change the content
-- `content/portfolio.ts`: name, role, intro, bio, GitHub, optional LinkedIn/contact email, other links, draft skill groups, experience, availability, résumé and metadata. No résumé or public email is displayed by default. Add an approved résumé PDF in `public/` and set `resume` to its root-relative path.
-- `content/projects.ts`: edit or add a project, its slug, alt text, image path, sample flag and optional role/demo/repository fields. Add an MDX file to `content/projects/` and import it in the metadata file. Add screenshots to `public/` and replace the illustration path and alt text. Label concept images and set `sample: false` only for real work.
-- `app/globals.css`: layout, tokens, and breakpoints. Local artwork is in `public/`. Replace `public/share.png` if you rebrand.
-- The site currently shows Kamil’s GitHub and confirmed React, Vue and Laravel skills. The data and development tools groups are explicitly draft; the about text is initial copy. Confirm these and replace the three samples with approved case studies before publishing.
+```bash
+npm run lint
+npm run typecheck
+npm test
+npm run build
+```
 
-## Enable the contact form
-1. Copy `.env.example` to `.env.local`.
-2. In Resend, add a sending domain, add the DNS records Resend gives you, and confirm the domain is verified. Create an API key with sending permissions for the intended domain where possible.
-3. Set `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` (an address on the verified domain), and `CONTACT_TO_EMAIL` (the fixed destination). The visitor address is Reply-To only. Never commit or prefix these secrets with `NEXT_PUBLIC_`.
-4. Restart or redeploy. The tests mock provider responses. After configuring your own domain and inbox, send one synthetic test and verify both provider acceptance and arrival in that inbox.
+After a production build, `npm start` starts it locally.
 
-The endpoint limits request size and field lengths and uses a honeypot. This does not replace edge rate limits for a heavily targeted public deployment. Monitor provider usage and add an edge rate limit if needed.
+## Deploy on Vercel
 
-## Vercel
-Import an approved repository as a Next.js project. Use npm, Node 22+, and the default build settings. Add the named variables in **Project Settings → Environment Variables**, using test credentials for Preview if needed. Set `NEXT_PUBLIC_SITE_URL` to a valid canonical origin before enabling indexing. Leave `SITE_INDEXABLE=false` for previews; only set `true` for an intended public production release. For a genuinely private hosted preview, enable Vercel Deployment Protection before sharing. Robots directives are not access control. A Vercel Preview environment remains noindex regardless of that flag.
+Import this repository with the **Next.js** preset, the repository root, and the default build settings. Deploy the `main` branch. For a public production site you want search engines to index, set `NEXT_PUBLIC_SITE_URL` to the final origin and `SITE_INDEXABLE=true`. Leave indexing off for previews; this does not make a deployment private.
 
-This source is prepared for a local or protected preview. Nothing is published or pushed by these instructions.
+The contact form is optional and hidden until configured. To enable it, add `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` (a verified Resend sender), and `CONTACT_TO_EMAIL` as server-side environment variables. Never commit those values. Redeploy and verify that a test message arrives before relying on the form.
+
+## Edit content
+
+- Profile, skills, experience, and contact details: `content/portfolio.ts`
+- Project cards and case studies: `content/projects.ts` and `content/projects/`
+- Styles and imagery: `app/globals.css` and `public/`
+
+Design reference: [Nova Astro by WebScale / ThemeWagon](https://preview.themewagon.com/nova-astro/). The implementation and portfolio illustrations are original.

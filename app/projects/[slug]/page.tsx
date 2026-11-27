@@ -18,7 +18,7 @@ export default async function ProjectPage({params}:Props){
  const Study=p.study;
  return <main id="main" tabIndex={-1} className="wrap study"><Link className="back-link" href="/#work">Back to selected work</Link>
   <header className="study-header"><span className="eyebrow"><span/>{p.sample?'Sample concept':'Case study'} / {p.category}</span><h1>{p.title}</h1><p>{p.summary}</p>{p.role&&<p>Role: {p.role}</p>}<ul className="tags">{p.stack.map(x=><li key={x}>{x}</li>)}</ul></header>
-  <figure className="study-art"><Image src={p.art} alt={p.alt} width={800} height={440} priority/><figcaption>{p.sample?'Concept illustration. Not a production screenshot.':p.alt}</figcaption></figure>
+  <figure className="study-art"><Image src={p.art} alt={p.alt} width={800} height={440} priority/><figcaption>{p.sample?'Concept illustration. Not a production screenshot.':p.illustrated?'Portfolio illustration. Not a production screenshot.':p.alt}</figcaption></figure>
   <article className="prose"><Study/></article>
   <div className="study-links">{p.demo&&<a href={p.demo}>Live demo</a>}{p.repository&&<a href={p.repository}>Source repository</a>}<Link className="back-link" href="/#work">Back to selected work</Link></div>
  </main>;

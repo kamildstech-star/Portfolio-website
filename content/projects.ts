@@ -1,15 +1,15 @@
-import Signal from './projects/signal-desk.mdx';
-import Ledger from './projects/ledger-and-loom.mdx';
-import Relay from './projects/relay-room.mdx';
-import type { ComponentType } from 'react';
+import TailorOS from './projects/tailoros.mdx';
+import TokenGames from './projects/token-games.mdx';
+import WebfixGuru from './projects/webfix-guru.mdx';
+import type {ComponentType} from 'react';
 
 export type Project = {
   slug:string; title:string; category:string; summary:string; stack:readonly string[];
-  sample:boolean; art:string; alt:string; study:ComponentType;
+  sample:boolean; art:string; alt:string; study:ComponentType; illustrated?:boolean; featured?:boolean;
   role?:string; demo?:string; repository?:string;
 };
-export const projects: readonly Project[] = [
-  {slug:'signal-desk',title:'Signal Desk',category:'Operations dashboard',summary:'A proposed dashboard to help small teams spot what needs attention and see who’s on it.',stack:['React','TypeScript','PostgreSQL'],sample:true,art:'/signal.svg',alt:'Concept illustration of a dark operations dashboard with a mint activity chart and queue',study:Signal},
-  {slug:'ledger-and-loom',title:'Ledger & Loom',category:'Commerce experience',summary:'A storefront concept that makes it easier to compare product variants and buy with confidence.',stack:['Next.js','Tailwind CSS','Commerce API'],sample:true,art:'/ledger.svg',alt:'Concept illustration of a warm editorial storefront with abstract textile product cards',study:Ledger},
-  {slug:'relay-room',title:'Relay Room',category:'Collaboration tool',summary:'A shared workspace concept that keeps decisions, next steps, and handoffs together.',stack:['Vue','Laravel','SQL'],sample:true,art:'/relay.svg',alt:'Concept illustration of a purple collaboration board with three status columns and example task cards',study:Relay}
+export const projects:readonly Project[]=[
+  {slug:'tailoros',title:'TailorOS',category:'SaaS application',featured:true,summary:'A tailor management application for a US client. Explore the order workflow and my role in application development at DS Technologies.',stack:['Tailor management','SaaS'],sample:false,illustrated:true,art:'/tailoros-cover.svg',alt:'Illustrative TailorOS cover with garment measurements and an order checklist',study:TailorOS,role:'Application development contributor'},
+  {slug:'token-games',title:'Token Games',category:'Frontend development',summary:'A gaming-related web project at DS Technologies where I was responsible for frontend development.',stack:['Frontend development','Web application'],sample:false,illustrated:true,art:'/token-games-cover.svg',alt:'Illustrative Token Games cover with a graphic pattern and a game catalog layout',study:TokenGames,role:'Frontend development'},
+  {slug:'webfix-guru',title:'Webfix Guru',category:'Client management CMS',summary:'A client management system for tracking requests from WhatsApp, assigning tasks, and following developer status.',stack:['WhatsApp','ClickUp','Task workflows'],sample:false,illustrated:true,art:'/webfix-cover.svg',alt:'Illustrative Webfix Guru cover with an incoming request queue and task statuses',study:WebfixGuru},
 ];

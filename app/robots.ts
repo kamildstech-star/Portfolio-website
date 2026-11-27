@@ -1,3 +1,4 @@
+export const dynamic='force-static';
 import type {MetadataRoute} from 'next';
 import {indexable,siteOrigin} from '@/content/portfolio';
 export default function robots(): MetadataRoute.Robots {
