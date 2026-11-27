@@ -1,0 +1,19 @@
+## Overview
+
+Ledger & Loom is a commerce concept for an independent textile shop. The proposed storefront puts material, care, and variant availability close to the buying decision.
+
+## Problem and intended users
+
+A shopper comparing similar textiles needs to tell which variants are in stock and what changes with size or material. A small merchant needs updates to the catalog to reach shoppers without re-editing page copy.
+
+## Proposed solution and architecture
+
+Next.js would server-render collection and product pages. A small client component would manage variant selection and announce stock changes. A commerce API would own the catalog, pricing, and inventory. The server would validate the chosen variant and current price before creating a checkout session.
+
+## Decisions and tradeoffs
+
+Cache product descriptions and imagery but recheck availability when adding to the cart and at checkout. Keep payment processing outside the portfolio concept and use a hosted checkout in a production implementation. Show a clear recovery path when a selected item becomes unavailable.
+
+## How I would validate it
+
+Exercise unavailable sizes, changed prices, keyboard-only variant selection, and failed checkout sessions. The illustration represents the proposed experience; there are no real orders or measured results.
