@@ -40,11 +40,11 @@ export default function Home(){
     <div className="hero-photo"><Image src="/kamil-shehzad-portrait.webp" alt="Portrait of Kamil Shehzad" width={1100} height={1100} sizes="(max-width: 760px) 90vw, 47vw" preload unoptimized/></div>
    </Entrance>
   </section>
-  <div className="discipline-band"><div className="wrap"><ul aria-label="Areas of focus"><li><span>3+ years</span><small>Web development experience</small></li><li><span>3 products</span><small>SaaS, gaming and service-delivery systems</small></li><li><span>React + Vue</span><small>Two frontend ecosystems</small></li><li><span>Full-stack</span><small>Laravel APIs to the interface</small></li></ul></div></div>
+  <div className="discipline-band"><div className="wrap"><ul aria-label="Areas of focus"><li><span>3+ years</span><small>Web development experience</small></li><li><span>4 products</span><small>SaaS, gaming, service delivery and medical logistics</small></li><li><span>React + Vue</span><small>Two frontend ecosystems</small></li><li><span>Full-stack</span><small>Laravel APIs to the interface</small></li></ul></div></div>
   <section id="work" className="work page-section" aria-label="Selected work">
    <div className="wrap">
-    <Reveal className="work-heading"><SectionHeading label="Portfolio" title="Selected work"/><p>Start with TailorOS, then explore my frontend work on Token Games and the client workflows behind Web Fix Guru.</p></Reveal>
-    <div className="project-grid">{projects.map((item,i)=><Reveal className={i===2?'project-wide':undefined} key={item.slug}><ProjectCard item={item} index={i}/></Reveal>)}</div>
+    <Reveal className="work-heading"><SectionHeading label="Portfolio" title="Selected work"/><p>Start with TailorOS, then explore my frontend work on Token Games, the client workflows behind Web Fix Guru, and medical logistics with Packetek NYC.</p></Reveal>
+    <div className="project-grid">{projects.map((item,i)=><Reveal className={i>=2?'project-wide':undefined} key={item.slug}><ProjectCard item={item} index={i}/></Reveal>)}</div>
    </div>
   </section>
   <section id="skills" className="capabilities page-section" aria-label="Capabilities">
