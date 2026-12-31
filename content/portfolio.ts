@@ -11,7 +11,7 @@ export const portfolio: Portfolio = {
   name:'Kamil Shehzad', firstName:'Kamil', role:'Full Stack Developer', location:'Faisalabad, Pakistan',
   intro:'Full-stack developer with 3+ years of experience building responsive interfaces, integrating APIs, and maintaining web applications.',
   bio:'I’m a full-stack developer based in Faisalabad, Pakistan. I work across PHP and Laravel on the backend and React or Vue on the frontend. At DS Technologies, I’ve contributed to SaaS and web applications, developed responsive interfaces, and worked on API integrations and application maintenance.',
-  email:'kamalshehzad857766@gmail.com', github:'https://github.com/kamildstech-star',
+  email:'kamalshehzad857766@gmail.com', github:'https://github.com/kamildstech-star', linkedin:'https://www.linkedin.com/in/kamil-shehzad-570924263/',
   phone:{display:'+92-3041142642',international:'+923041142642'},
   resume:'/kamil-shehzad-resume.pdf', socials:[],
   experience:[
@@ -22,7 +22,7 @@ export const portfolio: Portfolio = {
   ],
   education:[{program:'BS Computer Science',school:'GC University, Faisalabad',period:'2018–2022'}],
   skills:[
-    {title:'Frontend',items:['React.js','Vue.js','JavaScript','HTML','CSS','Bootstrap','jQuery','AJAX']},
+    {title:'Frontend',items:['React.js','Next.js','Vue.js','Nuxt.js','TypeScript','JavaScript','Tailwind CSS','HTML','CSS','Bootstrap','jQuery','AJAX']},
     {title:'Backend',items:['PHP','Laravel','OOP','MVC','REST API integration']},
     {title:'Database & services',items:['MySQL','Supabase']},
     {title:'Development tools',items:['Git','GitHub','Lovable','Claude','OpenAI Codex','Google Antigravity','Gemini Flash']},
