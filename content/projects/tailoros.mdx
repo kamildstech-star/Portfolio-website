@@ -1,22 +1,17 @@
-## The problem
+## The product
 
-A tailoring order carries information that needs to stay together: the garments requested, the customer's measurements, and the current stage of the work. When that information is scattered across messages and notebooks, orders get delayed and details get lost. TailorOS is a SaaS application for a US client that manages the whole process in one place.
+TailorOS is a made-to-measure tailoring SaaS for a US client. A tailoring order carries a lot of information that has to stay together — the garments requested, every style variant chosen, the customer's measurements and body analysis, and the factory the work goes to. TailorOS keeps that whole process in one system: a customer-facing order flow on one side, and a full admin panel running the operation on the other.
+
+## The customer order flow
+
+Ordering is a guided four-step flow — Garments, Order Details, Customer Info, Confirm. The customer picks a garment (three-piece, two-piece, jacket, trousers, vest, shirt) and then configures it variant by variant: jacket pockets, lapel and sleeve buttonholes, sleeve buttons, vents, monogram text, font, colour and position; trouser fabric, front style, pockets and extension style — each option shown with a visual preview. Measurements are captured in detail, with body and final measurement modes, clothing style, and a body analysis covering shoulder slope, belly shape, body type, seat, chest shape, posture and more. The product runs on subscription: a Free Starter plan with 10 free orders, then a professional plan for unlimited orders.
+
+## The admin panel
+
+![TailorOS admin panel mockup showing the dashboard, orders, recent orders, statistics and factory performance, with customer names blurred](/tailoros-admin-mockup.jpg)
+
+Behind the storefront is a complete admin panel: a dashboard with total orders, active factories, new customers and revenue; orders management; factories with production capacity and efficiency tracking; products, variants and variant options; measurements and body analysis records; users, billing, reports and settings. Orders carry their garment, user, customer, factory and status through the system, so production can be followed end to end.
 
 ## My role
 
-I was the primary application developer on TailorOS at DS Technologies and did most of the development work on the application. The product is built with React.js on the frontend and Supabase as the backend service, and I used Lovable as part of an AI-assisted development workflow to move faster without giving up control of the final code.
-
-## How a tailoring order moves
-
-<figure className="study-workflow">
-  <ol>
-    <li><strong>Record the order</strong><span>Capture the garment choices.</span></li>
-    <li><strong>Keep the measurements</strong><span>Keep the sizing details with the order.</span></li>
-    <li><strong>Track the work</strong><span>See where the order is in the process.</span></li>
-  </ol>
-  <figcaption>Illustrative workflow. It contains no client data and does not reproduce the production interface.</figcaption>
-</figure>
-
-## What this project shows
-
-TailorOS is the clearest example of how I work end to end: taking a real business workflow, shaping it into screens and data that stay in sync, and shipping it as a product a client can run their orders on. It is a client project, so the code and production interface are not public — the cover above is an original illustration, not a screenshot.
+I was the primary application developer on TailorOS at DS Technologies and did most of the development work on the application — frontend order flow and admin panel alike. The product is built with React.js on the frontend and Supabase as the backend service, and I used Lovable as part of an AI-assisted development workflow to move faster without giving up control of the final code. It is a client project, so the code is not public; the mockups above use real screens with customer names blurred.
