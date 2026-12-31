@@ -23,7 +23,7 @@ export const portfolio: Portfolio = {
   education:[{program:'BS Computer Science',school:'GC University, Faisalabad',period:'2018–2022'}],
   skills:[
     {title:'Frontend',items:['React.js','Next.js','Vue.js','Nuxt.js','TypeScript','JavaScript','Tailwind CSS','HTML','CSS','Bootstrap','jQuery','AJAX']},
-    {title:'Backend',items:['PHP','Laravel','OOP','MVC','REST API integration']},
+    {title:'Backend',items:['PHP','Laravel','OOP','MVC','REST API integration','Roles & permissions (RBAC)','WebSockets']},
     {title:'Database & services',items:['MySQL','Supabase']},
     {title:'Development tools',items:['Git','GitHub','Lovable','Claude','OpenAI Codex','Google Antigravity','Gemini Flash']},
   ],

@@ -1,15 +1,23 @@
 ## The problem
 
-Client requests were arriving on WhatsApp and then had to be turned into work: someone had to own each request, and someone had to know its status. Webfix Guru is a client management system that brings those requests into one workflow for task assignment and developer status tracking, with ClickUp integration in the project scope.
+Client requests were arriving on WhatsApp and then had to be turned into work: someone had to own each request, estimate it, get it approved, track its deadline, and bill for it. Web Fix Guru is a service delivery system that runs that whole operation in one place — clients, projects, requests, tasks, billing, and team permissions.
 
 ## My role
 
-I built almost all of Webfix Guru myself — the application is developed with Nuxt.js on the frontend and Laravel with MySQL on the backend. The one part that was not mine is the WhatsApp integration itself; everything built around it, from the request workflow to task assignment and status tracking, is my work.
+I built almost all of Web Fix Guru myself, with Nuxt.js on the frontend and Laravel with MySQL on the backend. The one part that was not mine is the WhatsApp integration itself; everything built around it — the request workflow, triage, task board, billing, and access control — is my work.
 
-## From request to task
+## From request to delivery
 
-A request arrives through WhatsApp and enters the system as work that can be assigned to a developer and followed through its statuses, instead of living only in a chat thread. The cover shows this sequence as an original illustration, not a screenshot.
+A request enters the system and goes through a guided triage workspace: review the request, classify it with priority, type and estimate, then convert it into work. Conversion is gated — client approval and the client's billing balance are checked before a task is created, so work never starts unapproved or unfunded.
+
+Approved work lands on a task operations board with list, board, calendar and timeline views. Tasks move through statuses such as needs triage, to do, assigned, in progress, in review and completed, with subtasks, comments, attachments, time tracking with a live timer, and ClickUp synchronisation.
+
+## Billing, SLA and control
+
+Projects run on different billing models — prepaid credits, monthly hourly, fixed scope, retainer and postpaid — with client wallets, credit usage statements and invoices. SLA rules track response and delivery deadlines, flag breaches, and feed an operations dashboard with delivery health, blocked and overdue work, and escalation signals.
+
+Access is controlled by granular roles and permissions covering approvals, billing, clients, projects, tasks, reports, settings and integrations, so each role — admin, project manager, developer, client — only sees and does what it should. Reports, an audit trail, an executive daily digest, and realtime updates over WebSockets keep the whole operation visible as it happens.
 
 ## What this project shows
 
-Webfix Guru is a full-stack build: a Nuxt.js interface, Laravel application logic, and a MySQL data model designed around how requests actually move through a team. It is a client system, so the code and production interface are not public.
+Web Fix Guru is a full-stack product build: a Nuxt.js interface, Laravel application logic, and a MySQL data model designed around how a service team actually delivers work. The mockup above uses real screens from the system, with client names, emails and rates blurred. The code itself is not public.
