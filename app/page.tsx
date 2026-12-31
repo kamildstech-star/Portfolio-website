@@ -22,7 +22,7 @@ const capabilities=[
 const faqs=[
  ['How do you start a project?','I start by getting clear on who it’s for, what they need to do, and the constraints we already know. Then I outline the smallest useful version and the flows worth testing first.'],
  ['Can you work across frontend and backend?','Yes. I work on interfaces and the application logic behind them. The API contract is where I make sure both sides agree about data, failures, and permissions.'],
- ['What will I find in a case study?','You’ll find the project context and my role where it’s documented. Cover illustrations are made for this portfolio and are not screenshots of client applications.'],
+ ['What will I find in a case study?','You’ll find the project context and my role where it’s documented. Where a cover uses real product screens, client names, emails and rates are blurred; other covers are illustrations made for this portfolio.'],
 ] as const;
 export default function Home(){
  const configured=Boolean(process.env.RESEND_API_KEY&&process.env.CONTACT_FROM_EMAIL&&process.env.CONTACT_TO_EMAIL);
@@ -40,10 +40,10 @@ export default function Home(){
     <div className="hero-photo"><Image src="/kamil-shehzad-portrait.webp" alt="Portrait of Kamil Shehzad" width={1100} height={1100} sizes="(max-width: 760px) 90vw, 47vw" preload unoptimized/></div>
    </Entrance>
   </section>
-  <div className="discipline-band"><div className="wrap"><ul aria-label="Areas of focus"><li><span>3+ years</span><small>In web development</small></li><li><span>Frontend</span><small>React and Vue</small></li><li><span>Backend</span><small>PHP and Laravel</small></li><li><span>SaaS</span><small>APIs and web applications</small></li></ul></div></div>
+  <div className="discipline-band"><div className="wrap"><ul aria-label="Areas of focus"><li><span>3+ years</span><small>Web development experience</small></li><li><span>3 products</span><small>SaaS, gaming and service-delivery systems</small></li><li><span>React + Vue</span><small>Two frontend ecosystems</small></li><li><span>Full-stack</span><small>Laravel APIs to the interface</small></li></ul></div></div>
   <section id="work" className="work page-section" aria-label="Selected work">
    <div className="wrap">
-    <Reveal className="work-heading"><SectionHeading label="Portfolio" title="Selected work"/><p>Start with TailorOS, then explore my frontend work on Token Games and the client workflows behind Webfix Guru.</p></Reveal>
+    <Reveal className="work-heading"><SectionHeading label="Portfolio" title="Selected work"/><p>Start with TailorOS, then explore my frontend work on Token Games and the client workflows behind Web Fix Guru.</p></Reveal>
     <div className="project-grid">{projects.map((item,i)=><Reveal className={i===2?'project-wide':undefined} key={item.slug}><ProjectCard item={item} index={i}/></Reveal>)}</div>
    </div>
   </section>
